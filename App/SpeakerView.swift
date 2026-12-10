@@ -53,6 +53,7 @@ struct SpeakerView: View {
                     RoundedRectangle(cornerRadius: 16).stroke(Color.accentColor, lineWidth: 2)
                         .overlay(Label("Choose speaker", systemImage: "airplayaudio").font(.title3.weight(.semibold)).foregroundStyle(Color.accentColor))
                         .allowsHitTesting(false)
+                        .accessibilityHidden(true)
                 )
             Text("If your speaker is not in the list, turn it on, hold its Bluetooth button until it is ready to pair, then pair it in Settings, Bluetooth. After that it appears here.")
                 .font(.callout)
